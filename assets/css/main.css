@@ -1,0 +1,207 @@
+/*  
+Content:
+- Variables
+- Base - настройки, сетка, вспомогательные классы
+- Base components - кнопки, инпуты и прочее
+- Components - основные компоненты страницы
+
+*/
+
+/******************************************
+VARIABLES
+*******************************************/
+
+:root {
+	/* Colors */
+	--content-width: 1200px;
+	--clr-txt: #222;
+	--clr-main: #7057c8;
+	--clr-main-hover: #5a42b0;
+	--clr-common: #A8A8F2;
+	--clr-common-hover: #239036;
+	--clr-common-txt: #239036;
+	
+	/* Font sizes */
+	--size-1: 12px;
+	--size-2: 14px;
+	--size-3: 16px;
+	--size-4: 20px;
+	--size-5: 26px;
+	--size-5: 34px;
+	--size-6: 44px;
+
+	--padding-main: 15px;
+	--radius-main: 15px;
+	--margin-main: 20px;
+
+	--border-color: #ccc;
+	--border-main: 1px;
+} 
+
+/************************************************************************************
+ 		Components
+*************************************************************************************/
+
+/*		header
+*************************************************************************************/
+
+.header {
+	background-color: var(--clr-main);
+	color: #fff;
+}
+.header:after {
+	content: '';
+}
+.header__top {
+	height: 35px;
+	background-color: var(--clr-main-hover);
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	right: 0px;
+}
+.header__header-title {
+	font-size: 5.4rem;
+	margin-bottom: 5px;
+}
+.header__header-subtitle {
+	font-size: 2.4rem;
+	margin-top: 0;
+}
+
+@media (max-width: 400px) {
+	.header__logo {
+		margin-right: 0;
+	}
+}
+
+/*		wrapper
+*************************************************************************************/
+
+.content {
+	overflow: visible;
+	z-index: 4;
+}
+
+/*		main
+*************************************************************************************/
+
+.main {
+	padding-top: var(--padding-main);
+}
+.main__block {
+	padding: var(--padding-main);
+	margin-bottom: var(--margin-main);
+}
+
+/*		sidebar
+*************************************************************************************/
+
+.sidebar {
+	border-radius: 30px;
+	background-color: var(--clr-common);
+	padding: 20px;
+	margin-top: -60px;
+	margin-left: var(--padding-main);
+	margin-right: var(--padding-main);
+	z-index:4;
+	border: 5px solid white;
+}
+.sidebar__block {
+	padding-bottom: 15px;
+	margin-bottom: 20px;
+}
+.sidebar__block-header {
+	margin-bottom: 10px;
+}
+.sidebar__block:not(:last-child) {
+	border-bottom: 1px solid white;
+}
+.sidebar__block-content {
+	padding-left: 10px;
+}
+.sidebar__icon {
+	width: 14px;
+	text-align: center;
+	margin-right: 10px;
+}
+
+.sidebar > *:last-child {
+	margin-bottom: 0;
+	padding-bottom: 0;
+}
+
+.sidebar .fa {
+	color: #fff;
+}
+.sidebar ul {
+	margin-left: 15px;
+	margin-bottom: 0;
+}
+.sidebar li::marker {
+	color: #fff;
+}
+.sidebar svg {
+	fill: #fff;
+	vertical-align: middle;
+}
+
+@media (max-width: 768px) {
+	.sidebar {
+		margin-top: 0;
+	}
+}
+
+/*		footer
+*************************************************************************************/
+
+.footer__panel {
+	border-radius: 20px;
+	background-color: var(--clr-dark);
+	color: #fff;
+	padding: 20px;
+}
+
+/*		unit
+*************************************************************************************/
+
+.unit__header .fa {
+	margin-right: 10px;
+}
+.unit__item--text {
+	padding-left: 20px;
+}
+
+/*		slider
+*************************************************************************************/
+
+.slider__list {
+	margin-bottom: 5px;
+}
+.slider__item {
+	display: block;
+}
+
+/*		fa
+*************************************************************************************/
+
+.fa {
+	color: var(--clr-common);
+}
+h2 .fa {
+	margin-right: 10px;
+}
+
+/*		contacts
+*************************************************************************************/
+
+.contacts__item {
+	display: flex;
+}
+
+/*		work
+*************************************************************************************/
+
+.work__thumb {
+	margin-bottom: 10px;
+}
